@@ -1,0 +1,57 @@
+
+.book-form-container {
+  background: #1e1e2f;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 400px;
+  margin: 20px auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  color: #f0f0f0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.book-form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.book-form-container input {
+  width: 100%;
+  padding: 10px 14px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background: #2c2c3c;
+  color: #f0f0f0;
+  font-size: 14px;
+  outline: none;
+}
+
+.book-form-container input::placeholder {
+  color: #aaaaaa;
+}
+
+.book-form-container button {
+  width: 48%;
+  padding: 10px;
+  margin: 10px 1%;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-form-container button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  background: #121212;
+  margin: 0;
+  padding: 0;
+}
